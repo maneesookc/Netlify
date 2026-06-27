@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maneesook Chotrungrat - IT Professional specializing in Information Systems Security and Service Delivery. Based in Bangkok, Thailand.">
+    <title>Maneesook Chotrungrat | IT Professional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        .nav-scrolled {
+            background-color: rgba(9, 9, 11, 0.95);
+            backdrop-filter: blur(12px);
+        }
+
+        .section-header {
+            font-size: 2.75rem;
+            line-height: 1.05;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+        }
+
+        .project-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+    <!-- NAV -->
+    <nav id="navbar" class="sticky top-0 z-50 border-b border-white/10 transition-all duration-300">
+        <div class="max-w-screen-2xl mx-auto px-8 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <div class="w-9 h-9 bg-sky-600 rounded-2xl flex items-center justify-center text-white font-bold text-xl">MC</div>
+                <span class="font-semibold text-xl tracking-tight">Maneesook</span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                <a href="#about" class="hover:text-sky-400 transition-colors">About</a>
+                <a href="#experience" class="hover:text-sky-400 transition-colors">Experience</a>
+                <a href="#skills" class="hover:text-sky-400 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-sky-400 transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-sky-400 transition-colors">Contact</a>
+            </div>
+            
+            <a href="#contact" 
+               class="px-6 py-2.5 bg-white text-zinc-950 font-semibold rounded-3xl hover:bg-sky-100 transition-all text-sm">
+               Get in touch
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="max-w-screen-2xl mx-auto px-8 pt-24 pb-20">
+        <div class="max-w-3xl">
+            <div class="inline-flex items-center px-4 py-2 bg-white/5 rounded-3xl text-sm mb-6 border border-white/10">
+                <span class="text-emerald-400">●</span>
+                <span class="ml-2">Bangkok, Thailand</span>
+            </div>
+            
+            <h1 class="heading-serif text-6xl md:text-7xl font-bold tracking-tighter leading-none mb-6">
+                Maneesook Chotrungrat
+            </h1>
+            
+            <p class="text-3xl text-zinc-400 mb-8">
+                IT Professional • Information Systems Security • Service Delivery
+            </p>
+            
+            <p class="max-w-lg text-lg text-zinc-300 mb-10">
+                Experienced IT specialist with background in government security operations, IT management, and AI technologies. 
+                Passionate about delivering secure, efficient IT services and building reliable systems.
+            </p>
+            
+            <div class="flex flex-wrap gap-4">
+                <a href="#contact" 
+                   class="px-8 py-4 bg-sky-600 hover:bg-sky-500 transition-colors font-semibold rounded-3xl">
+                    Let's Connect
+                </a>
+                <a href="#experience" 
+                   class="px-8 py-4 border border-white/30 hover:bg-white/5 transition-colors font-semibold rounded-3xl">
+                    View Experience
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-screen-2xl mx-auto px-8 py-20 border-t border-white/10">
+        <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-5">
+                <img src="Headshot 1.jpg" 
+                     class="rounded-3xl w-full max-w-[280px] shadow-2xl" 
+                     alt="Maneesook Chotrungrat">
+            </div>
+            <div class="md:col-span-7">
+                <h2 class="section-header mb-6">About Me</h2>
+                <div class="prose prose-invert text-zinc-300 text-lg leading-relaxed max-w-prose">
+                    <p>Results-driven IT Service Delivery professional with over seven years of hands-on experience as an Information System Security Officer and System Administrator in Access Management at the U.S. Embassy Bangkok CGFS (financial systems environment).</p>
+                    <p>Specialized in ServiceNow administration and ticket management—processing access requests, troubleshooting incidents, ensuring SLA compliance, and closing tickets efficiently to minimize user downtime.</p>
+                    <p>Solid experience with Active Directory for user provisioning, group management, and access troubleshooting. Proven track record in end-user support across enterprise tools (OpenNet, DMZ, DevNet, DIN, Office 365) while maintaining high compliance standards (ISO 9001, security policies).</p>
+                    <p>Created training videos, instructional docs, and conducted briefings to empower users. Strong customer service focus with awards for outstanding performance.</p>
+                    <p>Fluent in English (TOEIC 910/990), detail-oriented, analytical, and passionate about quality IT delivery. Master's in Information Technology Management.</p>
+                    <p class="font-medium text-sky-400 mt-6">Open to opportunities in IT Service Delivery, Helpdesk/Service Desk, or Access Management roles. Let's connect if you're building high-performing IT support teams!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="max-w-screen-2xl mx-auto px-8 py-20 bg-zinc-900/50 border-t border-white/10">
+        <h2 class="section-header mb-12">Experience</h2>
+        <div class="space-y-12">
+            <div class="flex flex-col md:flex-row gap-8">
+                <div class="md:w-64 flex-shrink-0">
+                    <div class="font-medium">U.S. State Department</div>
+                    <div class="text-zinc-400">Information System Security</div>
+                    <div class="text-sm text-zinc-500 mt-1">7+ years</div>
+                </div>
+                <div class="flex-1">
+                    <p class="text-zinc-300">Managed financial operations, compliance, and information security protocols in a high-stakes government environment. Conducted cybersecurity awareness training and system troubleshooting.</p>
+                </div>
+            </div>
+            
+           
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="max-w-screen-2xl mx-auto px-8 py-20 border-t border-white/10">
+        <h2 class="section-header mb-10">Skills &amp; Expertise</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-zinc-900 p-6 rounded-3xl">Information Security</div>
+            <div class="bg-zinc-900 p-6 rounded-3xl">IT Service Delivery</div>
+            <div class="bg-zinc-900 p-6 rounded-3xl">Cybersecurity Training</div>
+            <div class="bg-zinc-900 p-6 rounded-3xl">AI &amp; Automation</div>
+            <div class="bg-zinc-900 p-6 rounded-3xl">Windows Administration</div>
+            <div class="bg-zinc-900 p-6 rounded-3xl">System Troubleshooting</div>
+            <div class="bg-zinc-900 p-6 rounded-3xl">Compliance &amp; ISO Standards</div>
+            <div class="bg-zinc-900 p-6 rounded-3xl">Project Management</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="max-w-screen-2xl mx-auto px-8 py-20 border-t border-white/10 bg-zinc-900/30">
+        <h2 class="section-header mb-10">Featured Work</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-zinc-900 rounded-3xl p-8">
+                <div class="text-sky-400 mb-2">PERSONAL PROJECT</div>
+                <div class="font-semibold text-2xl mb-3">Cyber Hygiene Educational Content</div>
+                <p class="text-zinc-400">Creating short, practical videos on daily cybersecurity practices using AI tools for voice and editing.</p>
+            </div>
+            <div class="bg-zinc-900 rounded-3xl p-8">
+                <div class="text-sky-400 mb-2">PORTFOLIO</div>
+                <div class="font-semibold text-2xl mb-3">Modern Portfolio Website</div>
+                <p class="text-zinc-400">This very site, built with Tailwind CSS and hosted on Netlify — demonstrating clean, modern web development skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-screen-2xl mx-auto px-8 py-20 border-t border-white/10">
+        <div class="max-w-xl mx-auto text-center">
+            <h2 class="section-header mb-6">Let's Connect</h2>
+            <p class="text-xl text-zinc-400 mb-10">Open to IT Service Delivery opportunities and interesting collaborations in Bangkok and beyond.</p>
+            
+            <div class="text-left max-w-xs mx-auto space-y-3 text-lg">
+                <div><strong>Email:</strong> <a href="mailto:Maneesookc@icloud.com" class="text-sky-400 hover:underline">Maneesookc@icloud.com</a></div>
+                <div><strong>Tel:</strong> <a href="tel:+66641542534" class="text-sky-400 hover:underline">+66 64 154 2534</a></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-12 text-zinc-500 text-sm border-t border-white/10">
+        © 2026 Maneesook Chotrungrat • Built with ❤️ using Grok
+    </footer>
+
+    <script>
+        // Tailwind script
+        tailwind.config = {
+            content: [],
+            theme: {
+                extend: {}
+            }
+        };
+        
+        // Navbar scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('nav-scrolled');
+            } else {
+                nav.classList.remove('nav-scrolled');
+            }
+        });
+        
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
